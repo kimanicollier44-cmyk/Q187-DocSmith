@@ -1,0 +1,1 @@
+Q187-DocSmith by Darion Kellar: the README spec auditor for Darion's full documentation standard: scores any repo's README against the eight question sections, badges, cover reference, mermaid-per-script, structure tree, and emoji checks, with audit and fleet report modes Offline. Deterministic. Stdlib-only. Receipt-checked. Cap-aware. Fleet-grade.
